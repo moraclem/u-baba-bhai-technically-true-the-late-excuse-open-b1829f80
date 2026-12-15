@@ -8,26 +8,27 @@ Bounty: https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-ope
 
 ## The excuse
 
-> I missed the turn, turned around, and missed it from the other direction.
+> I spent fifteen minutes searching for the phone I was using as a flashlight.
 
-One line, 73 characters — comfortably inside the 1–180 character gate.
+One line, 76 characters — comfortably inside the 1–180 character gate.
 
 ## Why it is technically true
 
-Nothing in the line needs exaggeration to work. A driver can sail past an
-unmarked turn, realise the mistake, turn the car around, and then sail past
-the same turn again while approaching it from the opposite side — the
-landmarks all look different from that direction, which is exactly how the
-second miss happens. Every step in the sequence is an ordinary, literal
-event, so the excuse survives scrutiny word by word.
+The search really happened, and so did the delay. The phone never left
+the speaker's hand: its torch was on, lighting up every drawer, pocket,
+and cushion being checked for the very device doing the lighting. No
+part of the claim is invented — fifteen minutes were spent looking, the
+phone was missing as far as the searcher was concerned, and it was in
+use as a flashlight the whole time. Each clause is literally accurate;
+only the conclusion the listener first draws is wrong.
 
 ## How it lands
 
-The first half sounds almost responsible: a missed turn, promptly
-corrected. The laugh is the correction failing in mirror image. "Turned
-around" quietly sets up the geometry, so "the other direction" snaps the
-line shut — wrong twice, symmetrically. Short enough to say at the door
-with a straight face, and it blames nobody but the person saying it.
+The opening reads like a normal mishap: something essential was lost,
+time was burned finding it. The final words reframe the whole scene —
+the "lost" phone was the light source for its own search party. That
+last-second reversal is the joke, and it needs no embellishment, which
+is exactly why it can be delivered deadpan at the door.
 
 ## Run
 

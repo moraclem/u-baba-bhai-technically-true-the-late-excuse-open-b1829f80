@@ -1,11 +1,8 @@
-"""Write one technically true excuse for being late to /output/entry.txt."""
+"""Write the late excuse to /output/entry.txt after checking the gate."""
 
 from pathlib import Path
 
-EXCUSE = (
-    "I missed the turn, turned around, "
-    "and missed it from the other direction."
-)
+EXCUSE = "I spent fifteen minutes searching for the phone I was using as a flashlight."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
